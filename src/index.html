@@ -5,8 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Curbside Thai - Find a Dish</title>
   <link rel="stylesheet" href="styles.css">
-  <!-- TODO: link your script.js here, and remember defer -->
+  <script src="script.js" defer></script>
 </head>
+
 <body>
   <main class="card">
     <p class="eyebrow">Curbside Thai</p>
@@ -17,11 +18,10 @@
       <input type="text" id="search" placeholder="try: cur">
     </div>
 
-    <!-- Leave this empty. Your JavaScript fills it in. -->
+    <!-- JavaScript fills this in -->
     <ul class="menu" id="menu"></ul>
 
-    <!-- Leave this empty too. Your code writes a message here ONLY when
-         nothing matches, and clears it again when results come back. -->
+    <!-- Message only appears when no dishes match -->
     <p class="warning" id="empty"></p>
 
     <p class="line">Showing <span id="count">0</span></p>
